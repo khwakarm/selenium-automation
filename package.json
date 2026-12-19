@@ -1,0 +1,30 @@
+{
+  "name": "selenium-automation",
+  "version": "1.0.0",
+  "description": "automate usecases in selenium",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/khwakarm/selenium-automation.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/khwakarm/selenium-automation/issues"
+  },
+  "homepage": "https://github.com/khwakarm/selenium-automation#readme",
+  "dependencies": {
+    "selenium-webdriver": "^4.51.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/selenium-webdriver": "^4.35.7",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  }
+}
